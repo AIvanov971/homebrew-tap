@@ -1,6 +1,8 @@
 # AIvanov971's Homebrew tap
 
 ```bash
+brew tap aivanov971/tap
+brew trust aivanov971/tap        # Homebrew 7 asks you to trust a tap once
 brew install --cask aivanov971/tap/notchdeck
 ```
 
